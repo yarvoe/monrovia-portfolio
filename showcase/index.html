@@ -1,0 +1,505 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AIDTECH Liberia — 14 Website MVPs for Monrovia Businesses</title>
+<meta name="description" content="Working website prototypes built for 14 verified Liberian businesses without websites — Sinkor, Monrovia. Built by AIDTECH Liberia.">
+<meta name="theme-color" content="#0F172A">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230F172A'/%3E%3Ctext x='32' y='43' font-family='Georgia,serif' font-size='28' font-weight='700' fill='%2334D399' text-anchor='middle'%3EA%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/base.css">
+<style>
+:root{--ink:#0B1220;--paper:#F7F8FA;--card:#FFFFFF;--line:#E4E7EC;--muted:#667085;--accent:#34D399;--accent2:#0EA5E9}
+body{--f-head:'Plus Jakarta Sans',system-ui,sans-serif;--f-body:'Plus Jakarta Sans',system-ui,sans-serif;--head-w:800;--head-ls:-.03em;--paper:#F7F8FA;--paper-2:#EEF1F5;--tint:#EEF1F5;--card:#fff;--ink:#0B1220;--muted:#667085;--accent:#0B1220;--accent-2:#34D399;--on-accent:#fff;--line:#E4E7EC;--line-strong:#98A2B3;--radius:14px;--radius-lg:20px;--shadow-md:0 18px 44px -24px rgba(11,18,32,.25);--shadow-lg:0 30px 70px -34px rgba(11,18,32,.3);color-scheme:light}
+.hub-hero{position:relative;overflow:hidden;padding:clamp(3rem,8vw,6rem) 0 clamp(2rem,5vw,3.5rem);background:radial-gradient(120% 120% at 80% -10%,#12352c 0%,#0B1220 55%)}
+.hub-hero::after{content:"";position:absolute;inset:0;background-image:radial-gradient(circle at 1px 1px,rgba(255,255,255,.07) 1px,transparent 0);background-size:26px 26px;mask-image:linear-gradient(180deg,#000,transparent 75%);pointer-events:none}
+.hub-hero .wrap{position:relative;z-index:1}
+.hub-mark{display:inline-flex;align-items:center;gap:.6rem;padding:.45rem .9rem;border:1px solid rgba(52,211,153,.35);border-radius:999px;color:#A7F3D0;font-size:.72rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;background:rgba(52,211,153,.08)}
+.hub-hero h1{color:#fff;font-size:clamp(2.1rem,5.4vw,4rem);line-height:1.02;margin:1.3rem 0 1.1rem;max-width:19ch}
+.hub-hero h1 em{font-style:normal;color:#34D399}
+.hub-hero .lede{color:#B6C2D2;font-size:clamp(1rem,1.6vw,1.15rem);max-width:60ch}
+.hub-ctas{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.8rem}
+.btn--mint{background:#34D399;color:#052e22;box-shadow:0 14px 34px -14px rgba(52,211,153,.7)}
+.btn--outline{background:transparent;border:1px solid rgba(255,255,255,.28);color:#fff;box-shadow:none}
+.btn--outline:hover{background:rgba(255,255,255,.07);border-color:rgba(255,255,255,.5)}
+.hub-stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.1);border-radius:18px;overflow:hidden;margin-top:2.6rem}
+.hub-stat{background:rgba(255,255,255,.03);padding:1.1rem 1.2rem}
+.hub-stat b{display:block;color:#fff;font-size:clamp(1.4rem,2.6vw,1.9rem);line-height:1}
+.hub-stat span{display:block;color:#8FA1B8;font-size:.72rem;margin-top:.45rem;letter-spacing:.04em}
+.section-head--hub{display:flex;align-items:end;justify-content:space-between;gap:1.5rem;flex-wrap:wrap;margin-bottom:1.8rem}
+.filters{display:flex;flex-wrap:wrap;gap:.45rem;margin-bottom:1.8rem}
+.filter{padding:.5rem 1rem;border-radius:999px;border:1px solid var(--line);background:#fff;font-size:.8rem;font-weight:600;color:var(--muted);transition:.2s}
+.filter:hover{color:var(--ink);border-color:#C6CDD8}
+.filter.is-active{background:#0B1220;border-color:#0B1220;color:#fff}
+.sites{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.site-card{background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s}
+.site-card:hover{transform:translateY(-4px);box-shadow:0 24px 60px -30px rgba(11,18,32,.4)}
+.sc-media{position:relative;display:block;aspect-ratio:16/10;overflow:hidden;background:#EEF1F5}
+.sc-media img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.site-card:hover .sc-media img{transform:scale(1.05)}
+.sc-open{position:absolute;left:.8rem;bottom:.8rem;display:inline-flex;align-items:center;gap:.4rem;background:rgba(11,18,32,.82);color:#fff;-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);padding:.42rem .8rem;border-radius:999px;font-size:.72rem;font-weight:700;opacity:0;transform:translateY(6px);transition:.25s}
+.site-card:hover .sc-open{opacity:1;transform:none}
+.sc-open svg{width:13px;height:13px}
+.sc-body{padding:1.05rem 1.15rem 1.15rem;display:flex;flex-direction:column;gap:.4rem;flex:1}
+.sc-meta{display:flex;align-items:center;justify-content:space-between;gap:.6rem;font-size:.68rem;letter-spacing:.06em;text-transform:uppercase;font-weight:700}
+.sc-cat{color:var(--tone)}
+.sc-loc{display:inline-flex;align-items:center;gap:.25rem;color:var(--muted);letter-spacing:.02em;text-transform:none;font-weight:500;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.sc-loc svg{width:11px;height:11px;flex:none}
+.sc-body h3{font-size:1.02rem;line-height:1.25;letter-spacing:-.015em}
+.sc-hook{font-size:.8rem;color:var(--muted);line-height:1.5;min-height:2.4em}
+.sc-foot{display:flex;align-items:center;justify-content:space-between;gap:.6rem;margin-top:auto;padding-top:.8rem;border-top:1px solid var(--line)}
+.sc-review{display:inline-flex;align-items:center;gap:.3rem;font-size:.72rem;color:var(--muted);font-weight:600}
+.sc-review svg{width:11px;height:11px;color:#E8A33D}
+.sc-actions{display:flex;gap:.35rem}
+.sc-btn{display:inline-flex;align-items:center;justify-content:center;min-width:34px;height:32px;padding:0 .6rem;border-radius:9px;border:1px solid var(--line);font-size:.74rem;font-weight:700;color:var(--ink);transition:.2s}
+.sc-btn:hover{border-color:var(--ink);background:#F3F5F8}
+.sc-btn svg{width:14px;height:14px}
+.sc-btn--wa{background:#22C55E;border-color:#22C55E;color:#fff}
+.sc-btn--wa:hover{background:#16A34A;border-color:#16A34A}
+.playbook{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.pb{background:#fff;border:1px solid var(--line);border-radius:16px;padding:1.4rem}
+.pb .n{font-family:var(--f-head);font-size:.7rem;font-weight:800;letter-spacing:.14em;color:#0EA5E9;text-transform:uppercase}
+.pb h3{font-size:1rem;margin:.6rem 0 .45rem}
+.pb p{font-size:.84rem;color:var(--muted);line-height:1.6}
+.tip{margin-top:2rem;background:linear-gradient(120deg,#0B1220,#12352c);border-radius:18px;padding:clamp(1.5rem,4vw,2.4rem);color:#fff;position:relative;overflow:hidden}
+.tip::after{content:"";position:absolute;right:-60px;top:-60px;width:260px;height:260px;border-radius:50%;background:radial-gradient(circle,rgba(52,211,153,.28),transparent 70%)}
+.tip h3{font-size:1.15rem;margin-bottom:.5rem}
+.tip p{color:#B6C2D2;font-size:.9rem;max-width:70ch}
+.tip .btn{margin-top:1.2rem}
+@media(max-width:1000px){.sites{grid-template-columns:repeat(2,1fr)}.playbook{grid-template-columns:1fr}.hub-stats{grid-template-columns:1fr 1fr}}
+@media(max-width:640px){.sites{grid-template-columns:1fr}.hub-hero h1{font-size:clamp(1.9rem,8vw,2.6rem)}.sc-open{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<div class="demo-bar"><span class="dot"></span><span><strong>Internal showcase</strong> — 14 working prototypes for Monrovia businesses. Built by <a href="https://aidtech.42web.io/" target="_blank" rel="noopener">AIDTECH Liberia</a>.</span></div>
+<header class="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="#top">
+      <span class="brand-mark" style="background:#0B1220;color:#34D399">A</span>
+      <span class="brand-name">AIDTECH<span class="sr"> Liberia</span><small>Monrovia Web Studio</small></span>
+    </a>
+    <nav class="nav-links"><a href="#sites">The 14 sites</a><a href="#playbook">Outreach playbook</a><a href="#about">Method</a></nav>
+    <div class="nav-actions">
+      <a class="btn btn--sm" href="https://aidtech.42web.io/" target="_blank" rel="noopener">AIDTECH Liberia <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+<section class="hub-hero">
+  <div class="wrap">
+    <span class="hub-mark"><span style="width:7px;height:7px;border-radius:50%;background:#34D399;box-shadow:0 0 0 4px rgba(52,211,153,.2)"></span> 14 live prototypes · Monrovia · November 2026</span>
+    <h1>Websites for the businesses <em>Sinkor already trusts.</em></h1>
+    <p class="lede">Fourteen working, mobile-first websites built for verified Liberian businesses that don't have one — cafés, hotels, salons, pharmacies, miners and engineers. Each one loads fast on MTN and Orange data, takes orders on WhatsApp, and is ready to hand over.</p>
+    <div class="hub-ctas">
+      <a class="btn btn--mint" href="#sites"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg> Browse all 14 sites</a>
+      <a class="btn btn--outline" href="#playbook"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2Zm0 18.15h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.83 2.42a8.2 8.2 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.24 8.23Zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.24-.64.8-.78.97-.14.16-.29.18-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.12-.14.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.4-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.1-.22-.16-.47-.28Z"/></svg> Outreach playbook</a>
+    </div>
+    <div class="hub-stats">
+      <div class="hub-stat"><b>14</b><span>Working websites</span></div>
+      <div class="hub-stat"><b>6</b><span>Sectors covered</span></div>
+      <div class="hub-stat"><b>100%</b><span>Mobile-first &amp; lightweight</span></div>
+      <div class="hub-stat"><b>0</b><span>Build steps — plain HTML/CSS/JS</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="sites">
+  <div class="wrap">
+    <div class="section-head--hub reveal">
+      <div>
+        <span class="eyebrow">The portfolio</span>
+        <h2 class="h2" style="margin-top:.7rem">One site per prospect, built to pitch</h2>
+        <p class="lede" style="margin-top:.7rem">Open any demo, then hit the WhatsApp button on its card to send that business a ready-written pitch.</p>
+      </div>
+    </div>
+    <div class="filters" role="tablist" aria-label="Filter by sector">
+      <button class="filter is-active" data-f="all">All 14</button>
+      <button class="filter" data-f="24-Hour Pharmacy">24-Hour Pharmacy</button><button class="filter" data-f="Bar &amp; Restaurant">Bar &amp; Restaurant</button><button class="filter" data-f="Café &amp; Bakery">Café &amp; Bakery</button><button class="filter" data-f="Day Spa">Day Spa</button><button class="filter" data-f="Engineering &amp; Procurement">Engineering &amp; Procurement</button><button class="filter" data-f="Fragrance &amp; Accessories">Fragrance &amp; Accessories</button><button class="filter" data-f="Grill &amp; Lounge">Grill &amp; Lounge</button><button class="filter" data-f="Hotel">Hotel</button><button class="filter" data-f="Hotel &amp; Shuttle">Hotel &amp; Shuttle</button><button class="filter" data-f="K-Beauty &amp; Salon">K-Beauty &amp; Salon</button><button class="filter" data-f="Liberian Restaurant">Liberian Restaurant</button><button class="filter" data-f="Mining">Mining</button><button class="filter" data-f="Salon &amp; Spa">Salon &amp; Spa</button><button class="filter" data-f="Wholesale Pharmacy">Wholesale Pharmacy</button>
+    </div>
+    <div class="sites" id="site-grid">
+      <article class="site-card reveal" data-folder="kaldis-koffee" style="--tone:#A65A32">
+  <a class="sc-media" href="../kaldis-koffee/index.html?from=hq" aria-label="Open Kaldi&#x27;s Koffee demo" data-open="kaldis-koffee" data-url="../kaldis-koffee/index.html">
+    <img src="img/kaldis/hero.webp" alt="Kaldi&#x27;s Koffee website preview" loading="lazy">
+    <span class="sc-open"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg> View live demo</span>
+  </a>
+  <div class="sc-body">
+    <div class="sc-meta"><span class="sc-cat">Café &amp; Bakery</span><span class="sc-loc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg> 15th St, Sinkor</span></div>
+    <h3>Kaldi&#x27;s Koffee</h3>
+    <p class="sc-hook">Mobile menu + WhatsApp pre-orders</p>
+    <div class="sc-foot">
+      <span class="sc-review"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2Z"/></svg> Popular local café</span>
+      <div class="sc-actions">
+        <a class="sc-btn sc-btn--wa" href="https://wa.me/231776098216?text=Hello%20Kaldi%27s%20Koffee%20team%21%20I%20came%20across%20your%20page%20on%20Google%20Maps%20%E2%80%94%20you%20have%20great%20reviews%2C%20but%20I%20noticed%20you%20don%27t%20have%20a%20standalone%20website%20linked%20yet.%20I%27m%20a%20local%20web%20developer%20at%20AIDTECH%20Liberia%2C%20and%20I%20put%20together%20a%20quick%20sample%20website%20for%20Kaldi%27s%20Koffee%20so%20you%20can%20see%20how%20customers%20would%20view%20your%20services%20and%20message%20you%20directly%20on%20WhatsApp%20from%20Google%20search.%20Can%20I%20send%20you%20the%20preview%20link%20here%20on%20WhatsApp%3F%20%E2%80%94%20Let%20me%20know%20if%20you%27d%20like%20me%20to%20customise%20it%20and%20get%20it%20live%20for%20you%20this%20week%21" target="_blank" rel="noopener" title="Send the pitch on WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2Zm0 18.15h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.83 2.42a8.2 8.2 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.24 8.23Zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.24-.64.8-.78.97-.14.16-.29.18-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.12-.14.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.4-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.1-.22-.16-.47-.28Z"/></svg></a>
+        <button class="sc-btn" data-copy="kaldis-koffee" data-url="../kaldis-koffee/index.html" title="Copy the live preview link"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg></button>
+        <a class="sc-btn" href="tel:+231776098216" title="Call +231 77 609 8216"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92Z"/></svg></a>
+        <a class="sc-btn sc-btn--go" href="../kaldis-koffee/index.html?from=hq" data-open="kaldis-koffee">Open</a>
+      </div>
+    </div>
+  </div>
+</article>
+<article class="site-card reveal" data-folder="oporto-grill" style="--tone:#C2411D">
+  <a class="sc-media" href="../oporto-grill/index.html?from=hq" aria-label="Open Oporto Grill demo" data-open="oporto-grill" data-url="../oporto-grill/index.html">
+    <img src="img/oporto/hero.webp" alt="Oporto Grill website preview" loading="lazy">
+    <span class="sc-open"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg> View live demo</span>
+  </a>
+  <div class="sc-body">
+    <div class="sc-meta"><span class="sc-cat">Grill &amp; Lounge</span><span class="sc-loc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg> 22nd St, Tubman Blvd</span></div>
+    <h3>Oporto Grill</h3>
+    <p class="sc-hook">Menu, event bookings &amp; lounge hire</p>
+    <div class="sc-foot">
+      <span class="sc-review"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2Z"/></svg> 140+ Google reviews</span>
+      <div class="sc-actions">
+        <a class="sc-btn sc-btn--wa" href="https://wa.me/231778168190?text=Hello%20Oporto%20Grill%20team%21%20I%20came%20across%20your%20page%20on%20Google%20Maps%20%E2%80%94%20you%20have%20great%20reviews%2C%20but%20I%20noticed%20you%20don%27t%20have%20a%20standalone%20website%20linked%20yet.%20I%27m%20a%20local%20web%20developer%20at%20AIDTECH%20Liberia%2C%20and%20I%20put%20together%20a%20quick%20sample%20website%20for%20Oporto%20Grill%20so%20you%20can%20see%20how%20customers%20would%20view%20your%20services%20and%20message%20you%20directly%20on%20WhatsApp%20from%20Google%20search.%20Can%20I%20send%20you%20the%20preview%20link%20here%20on%20WhatsApp%3F%20%E2%80%94%20Let%20me%20know%20if%20you%27d%20like%20me%20to%20customise%20it%20and%20get%20it%20live%20for%20you%20this%20week%21" target="_blank" rel="noopener" title="Send the pitch on WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2Zm0 18.15h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.83 2.42a8.2 8.2 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.24 8.23Zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.24-.64.8-.78.97-.14.16-.29.18-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.12-.14.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.4-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.1-.22-.16-.47-.28Z"/></svg></a>
+        <button class="sc-btn" data-copy="oporto-grill" data-url="../oporto-grill/index.html" title="Copy the live preview link"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg></button>
+        <a class="sc-btn" href="tel:+231778168190" title="Call +231 77 816 8190"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92Z"/></svg></a>
+        <a class="sc-btn sc-btn--go" href="../oporto-grill/index.html?from=hq" data-open="oporto-grill">Open</a>
+      </div>
+    </div>
+  </div>
+</article>
+<article class="site-card reveal" data-folder="authentic-taste" style="--tone:#14532D">
+  <a class="sc-media" href="../authentic-taste/index.html?from=hq" aria-label="Open Authentic Taste demo" data-open="authentic-taste" data-url="../authentic-taste/index.html">
+    <img src="img/authentic/hero.webp" alt="Authentic Taste website preview" loading="lazy">
+    <span class="sc-open"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg> View live demo</span>
+  </a>
+  <div class="sc-body">
+    <div class="sc-meta"><span class="sc-cat">Liberian Restaurant</span><span class="sc-loc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg> 19th St, Russell Ave</span></div>
+    <h3>Authentic Taste</h3>
+    <p class="sc-hook">Digital menu + catering inquiry form</p>
+    <div class="sc-foot">
+      <span class="sc-review"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2Z"/></svg> Liberian-owned</span>
+      <div class="sc-actions">
+        <a class="sc-btn sc-btn--wa" href="https://wa.me/231881745467?text=Hello%20Authentic%20Taste%20team%21%20I%20came%20across%20your%20page%20on%20Google%20Maps%20%E2%80%94%20you%20have%20great%20reviews%2C%20but%20I%20noticed%20you%20don%27t%20have%20a%20standalone%20website%20linked%20yet.%20I%27m%20a%20local%20web%20developer%20at%20AIDTECH%20Liberia%2C%20and%20I%20put%20together%20a%20quick%20sample%20website%20for%20Authentic%20Taste%20so%20you%20can%20see%20how%20customers%20would%20view%20your%20services%20and%20message%20you%20directly%20on%20WhatsApp%20from%20Google%20search.%20Can%20I%20send%20you%20the%20preview%20link%20here%20on%20WhatsApp%3F%20%E2%80%94%20Let%20me%20know%20if%20you%27d%20like%20me%20to%20customise%20it%20and%20get%20it%20live%20for%20you%20this%20week%21" target="_blank" rel="noopener" title="Send the pitch on WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2Zm0 18.15h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.83 2.42a8.2 8.2 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.24 8.23Zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.24-.64.8-.78.97-.14.16-.29.18-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.12-.14.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.4-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.1-.22-.16-.47-.28Z"/></svg></a>
+        <button class="sc-btn" data-copy="authentic-taste" data-url="../authentic-taste/index.html" title="Copy the live preview link"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg></button>
+        <a class="sc-btn" href="tel:+231881745467" title="Call +231 88 174 5467"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92Z"/></svg></a>
+        <a class="sc-btn sc-btn--go" href="../authentic-taste/index.html?from=hq" data-open="authentic-taste">Open</a>
+      </div>
+    </div>
+  </div>
+</article>
+<article class="site-card reveal" data-folder="terracotta" style="--tone:#C0563B">
+  <a class="sc-media" href="../terracotta/index.html?from=hq" aria-label="Open Terracotta Bar &amp; Restaurant demo" data-open="terracotta" data-url="../terracotta/index.html">
+    <img src="img/terracotta/hero.webp" alt="Terracotta Bar &amp; Restaurant website preview" loading="lazy">
+    <span class="sc-open"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg> View live demo</span>
+  </a>
+  <div class="sc-body">
+    <div class="sc-meta"><span class="sc-cat">Bar &amp; Restaurant</span><span class="sc-loc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg> Sinkor / Central</span></div>
+    <h3>Terracotta Bar &amp; Restaurant</h3>
+    <p class="sc-hook">Daily specials board + reservations</p>
+    <div class="sc-foot">
+      <span class="sc-review"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2Z"/></svg> Lunchtime favourite</span>
+      <div class="sc-actions">
+        <a class="sc-btn sc-btn--wa" href="https://wa.me/231775039680?text=Hello%20Terracotta%20Bar%20%26%20Restaurant%20team%21%20I%20came%20across%20your%20page%20on%20Google%20Maps%20%E2%80%94%20you%20have%20great%20reviews%2C%20but%20I%20noticed%20you%20don%27t%20have%20a%20standalone%20website%20linked%20yet.%20I%27m%20a%20local%20web%20developer%20at%20AIDTECH%20Liberia%2C%20and%20I%20put%20together%20a%20quick%20sample%20website%20for%20Terracotta%20Bar%20%26%20Restaurant%20so%20you%20can%20see%20how%20customers%20would%20view%20your%20services%20and%20message%20you%20directly%20on%20WhatsApp%20from%20Google%20search.%20Can%20I%20send%20you%20the%20preview%20link%20here%20on%20WhatsApp%3F%20%E2%80%94%20Let%20me%20know%20if%20you%27d%20like%20me%20to%20customise%20it%20and%20get%20it%20live%20for%20you%20this%20week%21" target="_blank" rel="noopener" title="Send the pitch on WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2Zm0 18.15h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.83 2.42a8.2 8.2 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.24 8.23Zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.24-.64.8-.78.97-.14.16-.29.18-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.12-.14.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.4-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.1-.22-.16-.47-.28Z"/></svg></a>
+        <button class="sc-btn" data-copy="terracotta" data-url="../terracotta/index.html" title="Copy the live preview link"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg></button>
+        <a class="sc-btn" href="tel:+231775039680" title="Call +231 77 503 9680"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92Z"/></svg></a>
+        <a class="sc-btn sc-btn--go" href="../terracotta/index.html?from=hq" data-open="terracotta">Open</a>
+      </div>
+    </div>
+  </div>
+</article>
+<article class="site-card reveal" data-folder="afrilodge" style="--tone:#A8792F">
+  <a class="sc-media" href="../afrilodge/index.html?from=hq" aria-label="Open Afrilodge demo" data-open="afrilodge" data-url="../afrilodge/index.html">
+    <img src="img/afrilodge/hero.webp" alt="Afrilodge website preview" loading="lazy">
+    <span class="sc-open"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg> View live demo</span>
+  </a>
+  <div class="sc-body">
+    <div class="sc-meta"><span class="sc-cat">Hotel</span><span class="sc-loc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg> Carey St, Central Monrovia</span></div>
+    <h3>Afrilodge</h3>
+    <p class="sc-hook">Direct booking engine (zero OTA fee)</p>
+    <div class="sc-foot">
+      <span class="sc-review"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2Z"/></svg> 4.5★ · 37 reviews</span>
+      <div class="sc-actions">
+        <a class="sc-btn sc-btn--wa" href="https://wa.me/231775200200?text=Hello%20Afrilodge%20team%21%20I%20came%20across%20your%20page%20on%20Google%20Maps%20%E2%80%94%20you%20have%20great%20reviews%2C%20but%20I%20noticed%20you%20don%27t%20have%20a%20standalone%20website%20linked%20yet.%20I%27m%20a%20local%20web%20developer%20at%20AIDTECH%20Liberia%2C%20and%20I%20put%20together%20a%20quick%20sample%20website%20for%20Afrilodge%20so%20you%20can%20see%20how%20customers%20would%20view%20your%20services%20and%20message%20you%20directly%20on%20WhatsApp%20from%20Google%20search.%20Can%20I%20send%20you%20the%20preview%20link%20here%20on%20WhatsApp%3F%20%E2%80%94%20Let%20me%20know%20if%20you%27d%20like%20me%20to%20customise%20it%20and%20get%20it%20live%20for%20you%20this%20week%21" target="_blank" rel="noopener" title="Send the pitch on WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2Zm0 18.15h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.83 2.42a8.2 8.2 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.24 8.23Zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.24-.64.8-.78.97-.14.16-.29.18-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.12-.14.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.4-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.1-.22-.16-.47-.28Z"/></svg></a>
+        <button class="sc-btn" data-copy="afrilodge" data-url="../afrilodge/index.html" title="Copy the live preview link"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg></button>
+        <a class="sc-btn" href="tel:+231775200200" title="Call +231 77 520 0200"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92Z"/></svg></a>
+        <a class="sc-btn sc-btn--go" href="../afrilodge/index.html?from=hq" data-open="afrilodge">Open</a>
+      </div>
+    </div>
+  </div>
+</article>
+<article class="site-card reveal" data-folder="diana-hotel" style="--tone:#0E6E5C">
+  <a class="sc-media" href="../diana-hotel/index.html?from=hq" aria-label="Open Diana Hotel demo" data-open="diana-hotel" data-url="../diana-hotel/index.html">
+    <img src="img/diana/hero.webp" alt="Diana Hotel website preview" loading="lazy">
+    <span class="sc-open"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg> View live demo</span>
+  </a>
+  <div class="sc-body">
+    <div class="sc-meta"><span class="sc-cat">Hotel &amp; Shuttle</span><span class="sc-loc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg> Central Monrovia</span></div>
+    <h3>Diana Hotel</h3>
+    <p class="sc-hook">Room gallery, rates &amp; WhatsApp reservations</p>
+    <div class="sc-foot">
+      <span class="sc-review"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2Z"/></svg> 3-star · airport shuttle</span>
+      <div class="sc-actions">
+        <a class="sc-btn sc-btn--wa" href="https://wa.me/231777563333?text=Hello%20Diana%20Hotel%20team%21%20I%20came%20across%20your%20page%20on%20Google%20Maps%20%E2%80%94%20you%20have%20great%20reviews%2C%20but%20I%20noticed%20you%20don%27t%20have%20a%20standalone%20website%20linked%20yet.%20I%27m%20a%20local%20web%20developer%20at%20AIDTECH%20Liberia%2C%20and%20I%20put%20together%20a%20quick%20sample%20website%20for%20Diana%20Hotel%20so%20you%20can%20see%20how%20customers%20would%20view%20your%20services%20and%20message%20you%20directly%20on%20WhatsApp%20from%20Google%20search.%20Can%20I%20send%20you%20the%20preview%20link%20here%20on%20WhatsApp%3F%20%E2%80%94%20Let%20me%20know%20if%20you%27d%20like%20me%20to%20customise%20it%20and%20get%20it%20live%20for%20you%20this%20week%21" target="_blank" rel="noopener" title="Send the pitch on WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2Zm0 18.15h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.83 2.42a8.2 8.2 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.24 8.23Zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.24-.64.8-.78.97-.14.16-.29.18-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.12-.14.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.4-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.1-.22-.16-.47-.28Z"/></svg></a>
+        <button class="sc-btn" data-copy="diana-hotel" data-url="../diana-hotel/index.html" title="Copy the live preview link"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg></button>
+        <a class="sc-btn" href="tel:+231777563333" title="Call +231 77 756 3333"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92Z"/></svg></a>
+        <a class="sc-btn sc-btn--go" href="../diana-hotel/index.html?from=hq" data-open="diana-hotel">Open</a>
+      </div>
+    </div>
+  </div>
+</article>
+<article class="site-card reveal" data-folder="glow-salon-spa" style="--tone:#B0724A">
+  <a class="sc-media" href="../glow-salon-spa/index.html?from=hq" aria-label="Open Glow Salon &amp; Spa demo" data-open="glow-salon-spa" data-url="../glow-salon-spa/index.html">
+    <img src="img/glow/hero.webp" alt="Glow Salon &amp; Spa website preview" loading="lazy">
+    <span class="sc-open"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg> View live demo</span>
+  </a>
+  <div class="sc-body">
+    <div class="sc-meta"><span class="sc-cat">Salon &amp; Spa</span><span class="sc-loc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg> 13th St, Sinkor</span></div>
+    <h3>Glow Salon &amp; Spa</h3>
+    <p class="sc-hook">Service price list + online appointment booking</p>
+    <div class="sc-foot">
+      <span class="sc-review"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2Z"/></svg> 5.0★ rated</span>
+      <div class="sc-actions">
+        <a class="sc-btn sc-btn--wa" href="https://wa.me/231880520360?text=Hello%20Glow%20Salon%20%26%20Spa%20team%21%20I%20came%20across%20your%20page%20on%20Google%20Maps%20%E2%80%94%20you%20have%20great%20reviews%2C%20but%20I%20noticed%20you%20don%27t%20have%20a%20standalone%20website%20linked%20yet.%20I%27m%20a%20local%20web%20developer%20at%20AIDTECH%20Liberia%2C%20and%20I%20put%20together%20a%20quick%20sample%20website%20for%20Glow%20Salon%20%26%20Spa%20so%20you%20can%20see%20how%20customers%20would%20view%20your%20services%20and%20message%20you%20directly%20on%20WhatsApp%20from%20Google%20search.%20Can%20I%20send%20you%20the%20preview%20link%20here%20on%20WhatsApp%3F%20%E2%80%94%20Let%20me%20know%20if%20you%27d%20like%20me%20to%20customise%20it%20and%20get%20it%20live%20for%20you%20this%20week%21" target="_blank" rel="noopener" title="Send the pitch on WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2Zm0 18.15h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.83 2.42a8.2 8.2 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.24 8.23Zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.24-.64.8-.78.97-.14.16-.29.18-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.12-.14.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.4-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.1-.22-.16-.47-.28Z"/></svg></a>
+        <button class="sc-btn" data-copy="glow-salon-spa" data-url="../glow-salon-spa/index.html" title="Copy the live preview link"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg></button>
+        <a class="sc-btn" href="tel:+231880520360" title="Call +231 88 052 0360"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92Z"/></svg></a>
+        <a class="sc-btn sc-btn--go" href="../glow-salon-spa/index.html?from=hq" data-open="glow-salon-spa">Open</a>
+      </div>
+    </div>
+  </div>
+</article>
+<article class="site-card reveal" data-folder="mas-beauty-hair" style="--tone:#A8506C">
+  <a class="sc-media" href="../mas-beauty-hair/index.html?from=hq" aria-label="Open Màs Beauty &amp; Hair demo" data-open="mas-beauty-hair" data-url="../mas-beauty-hair/index.html">
+    <img src="img/mas/hero.webp" alt="Màs Beauty &amp; Hair website preview" loading="lazy">
+    <span class="sc-open"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg> View live demo</span>
+  </a>
+  <div class="sc-body">
+    <div class="sc-meta"><span class="sc-cat">K-Beauty &amp; Salon</span><span class="sc-loc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg> 17th St, Coleman Ave</span></div>
+    <h3>Màs Beauty &amp; Hair</h3>
+    <p class="sc-hook">Skincare e-commerce catalog + salon booking</p>
+    <div class="sc-foot">
+      <span class="sc-review"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2Z"/></svg> 4.9★</span>
+      <div class="sc-actions">
+        <a class="sc-btn sc-btn--wa" href="https://wa.me/231880811689?text=Hello%20M%C3%A0s%20Beauty%20%26%20Hair%20team%21%20I%20came%20across%20your%20page%20on%20Google%20Maps%20%E2%80%94%20you%20have%20great%20reviews%2C%20but%20I%20noticed%20you%20don%27t%20have%20a%20standalone%20website%20linked%20yet.%20I%27m%20a%20local%20web%20developer%20at%20AIDTECH%20Liberia%2C%20and%20I%20put%20together%20a%20quick%20sample%20website%20for%20M%C3%A0s%20Beauty%20%26%20Hair%20so%20you%20can%20see%20how%20customers%20would%20view%20your%20services%20and%20message%20you%20directly%20on%20WhatsApp%20from%20Google%20search.%20Can%20I%20send%20you%20the%20preview%20link%20here%20on%20WhatsApp%3F%20%E2%80%94%20Let%20me%20know%20if%20you%27d%20like%20me%20to%20customise%20it%20and%20get%20it%20live%20for%20you%20this%20week%21" target="_blank" rel="noopener" title="Send the pitch on WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2Zm0 18.15h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.83 2.42a8.2 8.2 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.24 8.23Zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.24-.64.8-.78.97-.14.16-.29.18-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.12-.14.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.4-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.1-.22-.16-.47-.28Z"/></svg></a>
+        <button class="sc-btn" data-copy="mas-beauty-hair" data-url="../mas-beauty-hair/index.html" title="Copy the live preview link"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg></button>
+        <a class="sc-btn" href="tel:+231880811689" title="Call +231 88 081 1689"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92Z"/></svg></a>
+        <a class="sc-btn sc-btn--go" href="../mas-beauty-hair/index.html?from=hq" data-open="mas-beauty-hair">Open</a>
+      </div>
+    </div>
+  </div>
+</article>
+<article class="site-card reveal" data-folder="upstyle-concept" style="--tone:#1A1A18">
+  <a class="sc-media" href="../upstyle-concept/index.html?from=hq" aria-label="Open UpStyle Concept Store demo" data-open="upstyle-concept" data-url="../upstyle-concept/index.html">
+    <img src="img/upstyle/hero.webp" alt="UpStyle Concept Store website preview" loading="lazy">
+    <span class="sc-open"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg> View live demo</span>
+  </a>
+  <div class="sc-body">
+    <div class="sc-meta"><span class="sc-cat">Fragrance &amp; Accessories</span><span class="sc-loc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg> Tubman Blvd, Sinkor</span></div>
+    <h3>UpStyle Concept Store</h3>
+    <p class="sc-hook">Lookbook catalog + Lonestar/Orange Money checkout</p>
+    <div class="sc-foot">
+      <span class="sc-review"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2Z"/></svg> High-rated boutique</span>
+      <div class="sc-actions">
+        <a class="sc-btn sc-btn--wa" href="https://wa.me/231887000098?text=Hello%20UpStyle%20Concept%20Store%20team%21%20I%20came%20across%20your%20page%20on%20Google%20Maps%20%E2%80%94%20you%20have%20great%20reviews%2C%20but%20I%20noticed%20you%20don%27t%20have%20a%20standalone%20website%20linked%20yet.%20I%27m%20a%20local%20web%20developer%20at%20AIDTECH%20Liberia%2C%20and%20I%20put%20together%20a%20quick%20sample%20website%20for%20UpStyle%20Concept%20Store%20so%20you%20can%20see%20how%20customers%20would%20view%20your%20services%20and%20message%20you%20directly%20on%20WhatsApp%20from%20Google%20search.%20Can%20I%20send%20you%20the%20preview%20link%20here%20on%20WhatsApp%3F%20%E2%80%94%20Let%20me%20know%20if%20you%27d%20like%20me%20to%20customise%20it%20and%20get%20it%20live%20for%20you%20this%20week%21" target="_blank" rel="noopener" title="Send the pitch on WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2Zm0 18.15h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.83 2.42a8.2 8.2 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.24 8.23Zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.24-.64.8-.78.97-.14.16-.29.18-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.12-.14.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.4-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.1-.22-.16-.47-.28Z"/></svg></a>
+        <button class="sc-btn" data-copy="upstyle-concept" data-url="../upstyle-concept/index.html" title="Copy the live preview link"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg></button>
+        <a class="sc-btn" href="tel:+231887000098" title="Call +231 88 700 0098"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92Z"/></svg></a>
+        <a class="sc-btn sc-btn--go" href="../upstyle-concept/index.html?from=hq" data-open="upstyle-concept">Open</a>
+      </div>
+    </div>
+  </div>
+</article>
+<article class="site-card reveal" data-folder="pamper-palace-spa" style="--tone:#93712F">
+  <a class="sc-media" href="../pamper-palace-spa/index.html?from=hq" aria-label="Open Pamper Palace Spa demo" data-open="pamper-palace-spa" data-url="../pamper-palace-spa/index.html">
+    <img src="img/pamper/hero.webp" alt="Pamper Palace Spa website preview" loading="lazy">
+    <span class="sc-open"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg> View live demo</span>
+  </a>
+  <div class="sc-body">
+    <div class="sc-meta"><span class="sc-cat">Day Spa</span><span class="sc-loc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg> Colony Club, Congo Town</span></div>
+    <h3>Pamper Palace Spa</h3>
+    <p class="sc-hook">Luxury wellness packages + booking site</p>
+    <div class="sc-foot">
+      <span class="sc-review"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2Z"/></svg> 4.7★</span>
+      <div class="sc-actions">
+        <a class="sc-btn sc-btn--wa" href="https://wa.me/231886517005?text=Hello%20Pamper%20Palace%20Spa%20team%21%20I%20came%20across%20your%20page%20on%20Google%20Maps%20%E2%80%94%20you%20have%20great%20reviews%2C%20but%20I%20noticed%20you%20don%27t%20have%20a%20standalone%20website%20linked%20yet.%20I%27m%20a%20local%20web%20developer%20at%20AIDTECH%20Liberia%2C%20and%20I%20put%20together%20a%20quick%20sample%20website%20for%20Pamper%20Palace%20Spa%20so%20you%20can%20see%20how%20customers%20would%20view%20your%20services%20and%20message%20you%20directly%20on%20WhatsApp%20from%20Google%20search.%20Can%20I%20send%20you%20the%20preview%20link%20here%20on%20WhatsApp%3F%20%E2%80%94%20Let%20me%20know%20if%20you%27d%20like%20me%20to%20customise%20it%20and%20get%20it%20live%20for%20you%20this%20week%21" target="_blank" rel="noopener" title="Send the pitch on WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2Zm0 18.15h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.83 2.42a8.2 8.2 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.24 8.23Zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.24-.64.8-.78.97-.14.16-.29.18-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.12-.14.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.4-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.1-.22-.16-.47-.28Z"/></svg></a>
+        <button class="sc-btn" data-copy="pamper-palace-spa" data-url="../pamper-palace-spa/index.html" title="Copy the live preview link"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg></button>
+        <a class="sc-btn" href="tel:+231886517005" title="Call +231 88 651 7005"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92Z"/></svg></a>
+        <a class="sc-btn sc-btn--go" href="../pamper-palace-spa/index.html?from=hq" data-open="pamper-palace-spa">Open</a>
+      </div>
+    </div>
+  </div>
+</article>
+<article class="site-card reveal" data-folder="lucky-pharmacy" style="--tone:#0B7A4F">
+  <a class="sc-media" href="../lucky-pharmacy/index.html?from=hq" aria-label="Open Lucky Pharmacy demo" data-open="lucky-pharmacy" data-url="../lucky-pharmacy/index.html">
+    <img src="img/lucky/hero.webp" alt="Lucky Pharmacy website preview" loading="lazy">
+    <span class="sc-open"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg> View live demo</span>
+  </a>
+  <div class="sc-body">
+    <div class="sc-meta"><span class="sc-cat">24-Hour Pharmacy</span><span class="sc-loc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg> 22nd St, Tubman Blvd</span></div>
+    <h3>Lucky Pharmacy</h3>
+    <p class="sc-hook">Branch info, wholesale form + WhatsApp refills</p>
+    <div class="sc-foot">
+      <span class="sc-review"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2Z"/></svg> 24-hour retail &amp; wholesale</span>
+      <div class="sc-actions">
+        <a class="sc-btn sc-btn--wa" href="https://wa.me/231886143143?text=Hello%20Lucky%20Pharmacy%20team%21%20I%20came%20across%20your%20page%20on%20Google%20Maps%20%E2%80%94%20you%20have%20great%20reviews%2C%20but%20I%20noticed%20you%20don%27t%20have%20a%20standalone%20website%20linked%20yet.%20I%27m%20a%20local%20web%20developer%20at%20AIDTECH%20Liberia%2C%20and%20I%20put%20together%20a%20quick%20sample%20website%20for%20Lucky%20Pharmacy%20so%20you%20can%20see%20how%20customers%20would%20view%20your%20services%20and%20message%20you%20directly%20on%20WhatsApp%20from%20Google%20search.%20Can%20I%20send%20you%20the%20preview%20link%20here%20on%20WhatsApp%3F%20%E2%80%94%20Let%20me%20know%20if%20you%27d%20like%20me%20to%20customise%20it%20and%20get%20it%20live%20for%20you%20this%20week%21" target="_blank" rel="noopener" title="Send the pitch on WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2Zm0 18.15h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.83 2.42a8.2 8.2 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.24 8.23Zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.24-.64.8-.78.97-.14.16-.29.18-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.12-.14.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.4-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.1-.22-.16-.47-.28Z"/></svg></a>
+        <button class="sc-btn" data-copy="lucky-pharmacy" data-url="../lucky-pharmacy/index.html" title="Copy the live preview link"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg></button>
+        <a class="sc-btn" href="tel:+231886143143" title="Call +231 88 614 3143"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92Z"/></svg></a>
+        <a class="sc-btn sc-btn--go" href="../lucky-pharmacy/index.html?from=hq" data-open="lucky-pharmacy">Open</a>
+      </div>
+    </div>
+  </div>
+</article>
+<article class="site-card reveal" data-folder="shine-pharmaceuticals" style="--tone:#1D4ED8">
+  <a class="sc-media" href="../shine-pharmaceuticals/index.html?from=hq" aria-label="Open Shine Pharmaceuticals demo" data-open="shine-pharmaceuticals" data-url="../shine-pharmaceuticals/index.html">
+    <img src="img/shine/hero.webp" alt="Shine Pharmaceuticals website preview" loading="lazy">
+    <span class="sc-open"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg> View live demo</span>
+  </a>
+  <div class="sc-body">
+    <div class="sc-meta"><span class="sc-cat">Wholesale Pharmacy</span><span class="sc-loc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg> Warren &amp; Benson St</span></div>
+    <h3>Shine Pharmaceuticals</h3>
+    <p class="sc-hook">B2B clinic supply catalog + order portal</p>
+    <div class="sc-foot">
+      <span class="sc-review"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2Z"/></svg> 5.0★</span>
+      <div class="sc-actions">
+        <a class="sc-btn sc-btn--wa" href="https://wa.me/231777880001?text=Hello%20Shine%20Pharmaceuticals%20team%21%20I%20came%20across%20your%20page%20on%20Google%20Maps%20%E2%80%94%20you%20have%20great%20reviews%2C%20but%20I%20noticed%20you%20don%27t%20have%20a%20standalone%20website%20linked%20yet.%20I%27m%20a%20local%20web%20developer%20at%20AIDTECH%20Liberia%2C%20and%20I%20put%20together%20a%20quick%20sample%20website%20for%20Shine%20Pharmaceuticals%20so%20you%20can%20see%20how%20customers%20would%20view%20your%20services%20and%20message%20you%20directly%20on%20WhatsApp%20from%20Google%20search.%20Can%20I%20send%20you%20the%20preview%20link%20here%20on%20WhatsApp%3F%20%E2%80%94%20Let%20me%20know%20if%20you%27d%20like%20me%20to%20customise%20it%20and%20get%20it%20live%20for%20you%20this%20week%21" target="_blank" rel="noopener" title="Send the pitch on WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2Zm0 18.15h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.83 2.42a8.2 8.2 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.24 8.23Zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.24-.64.8-.78.97-.14.16-.29.18-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.12-.14.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.4-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.1-.22-.16-.47-.28Z"/></svg></a>
+        <button class="sc-btn" data-copy="shine-pharmaceuticals" data-url="../shine-pharmaceuticals/index.html" title="Copy the live preview link"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg></button>
+        <a class="sc-btn" href="tel:+231777880001" title="Call +231 77 788 0001"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92Z"/></svg></a>
+        <a class="sc-btn sc-btn--go" href="../shine-pharmaceuticals/index.html?from=hq" data-open="shine-pharmaceuticals">Open</a>
+      </div>
+    </div>
+  </div>
+</article>
+<article class="site-card reveal" data-folder="tripologic-mining" style="--tone:#8A6D28">
+  <a class="sc-media" href="../tripologic-mining/index.html?from=hq" aria-label="Open Tripologic Mining demo" data-open="tripologic-mining" data-url="../tripologic-mining/index.html">
+    <img src="img/trp/hero.webp" alt="Tripologic Mining website preview" loading="lazy">
+    <span class="sc-open"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg> View live demo</span>
+  </a>
+  <div class="sc-body">
+    <div class="sc-meta"><span class="sc-cat">Mining</span><span class="sc-loc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg> 10th St, Sinkor</span></div>
+    <h3>Tripologic Mining</h3>
+    <p class="sc-hook">Investor-ready profile, compliance &amp; contact portal</p>
+    <div class="sc-foot">
+      <span class="sc-review"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2Z"/></svg> Licensed small-scale</span>
+      <div class="sc-actions">
+        <a class="sc-btn sc-btn--wa" href="https://wa.me/231770108758?text=Hello%20Tripologic%20Mining%20team%21%20I%20came%20across%20your%20page%20on%20Google%20Maps%20%E2%80%94%20you%20have%20great%20reviews%2C%20but%20I%20noticed%20you%20don%27t%20have%20a%20standalone%20website%20linked%20yet.%20I%27m%20a%20local%20web%20developer%20at%20AIDTECH%20Liberia%2C%20and%20I%20put%20together%20a%20quick%20sample%20website%20for%20Tripologic%20Mining%20so%20you%20can%20see%20how%20customers%20would%20view%20your%20services%20and%20message%20you%20directly%20on%20WhatsApp%20from%20Google%20search.%20Can%20I%20send%20you%20the%20preview%20link%20here%20on%20WhatsApp%3F%20%E2%80%94%20Let%20me%20know%20if%20you%27d%20like%20me%20to%20customise%20it%20and%20get%20it%20live%20for%20you%20this%20week%21" target="_blank" rel="noopener" title="Send the pitch on WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2Zm0 18.15h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.83 2.42a8.2 8.2 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.24 8.23Zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.24-.64.8-.78.97-.14.16-.29.18-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.12-.14.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.4-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.1-.22-.16-.47-.28Z"/></svg></a>
+        <button class="sc-btn" data-copy="tripologic-mining" data-url="../tripologic-mining/index.html" title="Copy the live preview link"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg></button>
+        <a class="sc-btn" href="tel:+231770108758" title="Call +231 77 010 8758"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92Z"/></svg></a>
+        <a class="sc-btn sc-btn--go" href="../tripologic-mining/index.html?from=hq" data-open="tripologic-mining">Open</a>
+      </div>
+    </div>
+  </div>
+</article>
+<article class="site-card reveal" data-folder="ipcll" style="--tone:#0E7490">
+  <a class="sc-media" href="../ipcll/index.html?from=hq" aria-label="Open Infrastructure &amp; Procurement Liberia (IPCLL) demo" data-open="ipcll" data-url="../ipcll/index.html">
+    <img src="img/ipcll/hero.webp" alt="Infrastructure &amp; Procurement Liberia (IPCLL) website preview" loading="lazy">
+    <span class="sc-open"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg> View live demo</span>
+  </a>
+  <div class="sc-body">
+    <div class="sc-meta"><span class="sc-cat">Engineering &amp; Procurement</span><span class="sc-loc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg> 72nd Rd, Paynesville</span></div>
+    <h3>Infrastructure &amp; Procurement Liberia (IPCLL)</h3>
+    <p class="sc-hook">Project portfolio + tender capability statement</p>
+    <div class="sc-foot">
+      <span class="sc-review"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2Z"/></svg> 100% Liberian-owned</span>
+      <div class="sc-actions">
+        <a class="sc-btn sc-btn--wa" href="https://wa.me/231880422000?text=Hello%20Infrastructure%20%26%20Procurement%20Liberia%20%28IPCLL%29%20team%21%20I%20came%20across%20your%20page%20on%20Google%20Maps%20%E2%80%94%20you%20have%20great%20reviews%2C%20but%20I%20noticed%20you%20don%27t%20have%20a%20standalone%20website%20linked%20yet.%20I%27m%20a%20local%20web%20developer%20at%20AIDTECH%20Liberia%2C%20and%20I%20put%20together%20a%20quick%20sample%20website%20for%20Infrastructure%20%26%20Procurement%20Liberia%20%28IPCLL%29%20so%20you%20can%20see%20how%20customers%20would%20view%20your%20services%20and%20message%20you%20directly%20on%20WhatsApp%20from%20Google%20search.%20Can%20I%20send%20you%20the%20preview%20link%20here%20on%20WhatsApp%3F%20%E2%80%94%20Let%20me%20know%20if%20you%27d%20like%20me%20to%20customise%20it%20and%20get%20it%20live%20for%20you%20this%20week%21" target="_blank" rel="noopener" title="Send the pitch on WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2Zm0 18.15h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.83 2.42a8.2 8.2 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.24 8.23Zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.24-.64.8-.78.97-.14.16-.29.18-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.12-.14.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.4-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.1-.22-.16-.47-.28Z"/></svg></a>
+        <button class="sc-btn" data-copy="ipcll" data-url="../ipcll/index.html" title="Copy the live preview link"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg></button>
+        <a class="sc-btn" href="tel:+231880422000" title="Call +231 88 042 2000"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92Z"/></svg></a>
+        <a class="sc-btn sc-btn--go" href="../ipcll/index.html?from=hq" data-open="ipcll">Open</a>
+      </div>
+    </div>
+  </div>
+</article>
+    </div>
+  </div>
+</section>
+
+<section class="section section--tint" id="playbook">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div>
+        <span class="eyebrow">Outreach playbook</span>
+        <h2 class="h2" style="margin-top:.7rem">How to turn a demo into a client</h2>
+      </div>
+    </div>
+    <div class="playbook">
+      <div class="pb reveal"><span class="n">Step 01</span><h3>Lead with the live demo</h3><p>Send the link before any pitch. Decision-makers in Monrovia respond to seeing their own brand live on a phone — not to a cold email. Every card here has a pre-written WhatsApp message ready.</p></div>
+      <div class="pb reveal" data-d="1"><span class="n">Step 02</span><h3>Sell the infrastructure fit</h3><p>These sites are deliberately tiny — no heavy frameworks. Say it plainly: <em>"loads fast on Lonestar and Orange 4G, works on a $40 Android."</em> That's the differentiator against template builders.</p></div>
+      <div class="pb reveal" data-d="2"><span class="n">Step 03</span><h3>Bundle the Google Business Profile</h3><p>Offer to link the new site to their Google Maps listing so they rank higher on "near me" searches in Sinkor. It's the cheapest upsell you have and it makes the website visibly earn money.</p></div>
+      <div class="pb reveal"><span class="n">Step 04</span><h3>Charge for the switch-on, not the build</h3><p>The build is already done — that's your leverage. Price the go-live: domain (.com or .com.lr), photography, real menu/prices, and a monthly care plan.</p></div>
+      <div class="pb reveal" data-d="1"><span class="n">Step 05</span><h3>Collect real content in one visit</h3><p>One afternoon with a phone gets you the menu, the prices, five photos and the manager's sign-off. Replace the sample content the same day and send the finished link.</p></div>
+      <div class="pb reveal" data-d="2"><span class="n">Step 06</span><h3>Close with a WhatsApp receipt copy</h3><p>Every site routes orders to the owner's WhatsApp. Show them the message their customer will send — that single demo closes more deals than any slide deck.</p></div>
+    </div>
+    <div class="tip reveal">
+      <h3>Two honest notes before you pitch</h3>
+      <p><strong>1.</strong> Tripologic Mining already runs a basic WordPress site (tripologicmining.com) — reposition that pitch as a <em>rebuild</em> or an <em>investor-facing upgrade</em>, or skip it. <strong>2.</strong> All demos carry a "Design demo — prepared by AIDTECH Liberia" ribbon and use sample menus, prices and hours. Keep it until the business signs off — it protects you and it makes the hand-over feel like a transition, not a bait-and-switch.</p>
+      <a class="btn btn--mint" href="https://aidtech.42web.io/" target="_blank" rel="noopener">AIDTECH Liberia <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="about">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div>
+        <span class="eyebrow">Method</span>
+        <h2 class="h2" style="margin-top:.7rem">Built for Liberian infrastructure</h2>
+      </div>
+    </div>
+    <div class="grid grid-4">
+      <div class="feature reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M1 3h15v13H1z"/><path d="M16 8h4l3 3v5h-7V8Z"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg></div><h3>Fast on 4G</h3><p>Compressed WebP images and zero frameworks. Most pages are well under 500KB.</p></div>
+      <div class="feature reveal" data-d="1"><div class="ic"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2Zm0 18.15h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.83 2.42a8.2 8.2 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.24 8.23Zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.24-.64.8-.78.97-.14.16-.29.18-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.12-.14.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.4-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.1-.22-.16-.47-.28Z"/></svg></div><h3>WhatsApp-first</h3><p>Every order, booking and enquiry opens a pre-filled WhatsApp message to the owner.</p></div>
+      <div class="feature reveal" data-d="2"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg></div><h3>Maps &amp; schema</h3><p>Google Maps embeds plus LocalBusiness structured data so Google understands the business.</p></div>
+      <div class="feature reveal" data-d="3"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z"/><path d="m9 12 2 2 4-4"/></svg></div><h3>No lock-in</h3><p>Static HTML, CSS and JS. Host free on GitHub Pages or Vercel; edit with any text editor.</p></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-bottom" style="border:0;padding-top:0">
+      <a class="aidtech" href="https://aidtech.42web.io/" target="_blank" rel="noopener"><span class="a-dot"></span> Developed by <b>AIDTECH Liberia</b></a>
+      <p class="footer-demo">14 prototype websites for Monrovia businesses — internal portfolio, November 2026. Content is illustrative until adopted by each business. © 2026 AIDTECH Liberia.</p>
+    </div>
+  </div>
+</footer>
+<script src="js/site.js" defer></script>
+<script>
+/* ---- sector filter ---- */
+document.querySelectorAll('.filter').forEach(function(btn){
+  btn.addEventListener('click',function(){
+    var f=btn.getAttribute('data-f');
+    document.querySelectorAll('.filter').forEach(function(b){b.classList.remove('is-active')});
+    btn.classList.add('is-active');
+    document.querySelectorAll('.site-card').forEach(function(c){
+      var cat=c.querySelector('.sc-cat').textContent.trim();
+      var show = (f==='all' || cat===f);
+      c.style.display = show?'':'none';
+    });
+  });
+});
+
+/* ---- copy the site's real live URL (works on any host) ---- */
+function toast(msg){
+  var t=document.getElementById('hub-toast');
+  t.querySelector('.ht-msg').textContent=msg;
+  t.classList.add('is-on');
+  clearTimeout(window.__ht);
+  window.__ht=setTimeout(function(){t.classList.remove('is-on')},2600);
+}
+function siteUrl(folder){
+  // resolve against whatever base the showcase is served from
+  var a=document.createElement('a');
+  a.href='../'+folder+'/';
+  return a.href;
+}
+document.querySelectorAll('[data-copy]').forEach(function(btn){
+  btn.addEventListener('click',function(){
+    var url=siteUrl(btn);
+    function done(){ toast('Preview link copied — ready to paste in WhatsApp'); }
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done,function(){ window.prompt('Copy this link:',url); });
+    }else{
+      window.prompt('Copy this link:',url);
+    }
+  });
+});
+</script>
+<div class="toast" id="hub-toast" role="status" aria-live="polite">
+  <span class="t-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span>
+  <span class="ht-msg"></span>
+</div>
+</body>
+</html>

@@ -1,0 +1,9 @@
+{
+  "name": "diana-hotel",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Diana Hotel website concept \u2014 AIDTECH Liberia",
+  "scripts": {
+    "start": "python3 -m http.server 8080"
+  }
+}

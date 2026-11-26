@@ -1,0 +1,9 @@
+{
+  "name": "ipcll",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Infrastructure & Procurement Liberia (IPCLL) website concept \u2014 AIDTECH Liberia",
+  "scripts": {
+    "start": "python3 -m http.server 8080"
+  }
+}
