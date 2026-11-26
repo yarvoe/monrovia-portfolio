@@ -2,6 +2,7 @@
   "cleanUrls": false,
   "trailingSlash": true,
   "buildCommand": "bash build.sh",
+  "outputDirectory": "public",
   "redirects": [
     { "source": "/", "destination": "/showcase/", "permanent": false }
   ]
