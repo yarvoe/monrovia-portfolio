@@ -1,0 +1,208 @@
+{
+  "slug": "lucky-pharmacy",
+  "kind": "pharmacy",
+  "data": {
+    "folder": "lucky-pharmacy",
+    "slug": "lucky-pharmacy",
+    "img": "lucky",
+    "name": "Lucky Pharmacy",
+    "kicker": "24-Hour Pharmacy · Sinkor",
+    "tagline": "Open when you need it.",
+    "title": "Lucky Pharmacy — 24-Hour Retail & Wholesale Pharmacy, 22nd Street, Sinkor, Monrovia",
+    "desc": "Lucky Pharmacy, 22nd Street, Tubman Boulevard, Sinkor — 24-hour retail and wholesale pharmacy. Check stock, refill prescriptions and request delivery on WhatsApp.",
+    "footer_about": "A 24-hour retail and wholesale pharmacy on Tubman Boulevard — because illness doesn't keep office hours.",
+    "street": "22nd Street, Tubman Blvd",
+    "area": "Sinkor, Monrovia",
+    "area_short": "Sinkor",
+    "phone": "+231 88 614 3143",
+    "phone_tel": "+231886143143",
+    "wa": "231886143143",
+    "map_query": "Lucky Pharmacy, 22nd Street, Tubman Boulevard, Sinkor, Monrovia, Liberia",
+    "rating": 4.6,
+    "reviews": 45,
+    "hours_short": "Open 24 hours",
+    "schema_type": "Pharmacy",
+    "font": "archivo",
+    "head_w": 700,
+    "head_ls": "-0.02em",
+    "radius": "12px",
+    "radius_lg": "18px",
+    "theme": {
+      "paper": "#F5F9F7",
+      "tint": "#E7F0EC",
+      "card": "#FFFFFF",
+      "ink": "#0F2620",
+      "muted": "#5A6B66",
+      "accent": "#0B7A4F",
+      "accent2": "#084C33",
+      "on_accent": "#FFFFFF",
+      "line": "#D9E6E0",
+      "line_strong": "#A9C4B8"
+    },
+    "wa_msg": "Hello Lucky Pharmacy! I'd like to check stock / refill a prescription.",
+    "nav": [
+      [
+        "Refill & order",
+        "order"
+      ],
+      [
+        "Wholesale",
+        "wholesale"
+      ],
+      [
+        "Branches",
+        "branches"
+      ],
+      [
+        "Visit",
+        "visit"
+      ]
+    ],
+    "wa_cta": "Refill on WhatsApp",
+    "hero_eyebrow": "24 hours · Tubman Blvd, Sinkor",
+    "hero_h1": "Open. Even<br><em>at 2am.</em>",
+    "hero_sub": "Retail and wholesale medicine, baby care and first aid from a pharmacy that stays open around the clock. Send a photo of your prescription — it's ready when you arrive.",
+    "stats": [
+      [
+        "24/7",
+        "Open every hour of every day"
+      ],
+      [
+        "Retail",
+        "& wholesale pricing"
+      ],
+      [
+        "Delivery",
+        "Around Sinkor & central Monrovia"
+      ]
+    ],
+    "unavailable": true,
+    "features": [
+      [
+        "clock",
+        "Never closes",
+        "24 hours, 7 days — including holidays."
+      ],
+      [
+        "phone",
+        "Prescription refill by photo",
+        "Send a photo on WhatsApp and collect without waiting."
+      ],
+      [
+        "truck",
+        "Local delivery",
+        "Sinkor and central Monrovia, priced by distance."
+      ],
+      [
+        "shield",
+        "Licensed pharmacists",
+        "Qualified staff on site at all hours."
+      ]
+    ],
+    "categories": [
+      [
+        "Pain & fever relief",
+        [
+          "Paracetamol 500mg (20 tabs)",
+          "Ibuprofen 400mg (20 tabs)",
+          "Cold & flu combo pack",
+          "ORAL REHYDRATION salts",
+          "Antiseptic wipes"
+        ]
+      ],
+      [
+        "Malaria & antibiotics",
+        [
+          "Coartem (artemether/lumefantrine)",
+          "Artemether injections",
+          "Amoxicillin 500mg",
+          "Metronidazole 400mg",
+          "Ciprofloxacin 500mg"
+        ]
+      ],
+      [
+        "Baby & mother",
+        [
+          "Infant paracetamol syrup",
+          "Baby wipes (large pack)",
+          "Pampers-style diapers",
+          "Infant multivitamin drops",
+          "Folic acid (prenatal)"
+        ]
+      ],
+      [
+        "Chronic care",
+        [
+          "Amlodipine 5mg (30 tabs)",
+          "Metformin 500mg (30 tabs)",
+          "Insulin cooler bags",
+          "Glucose test strips",
+          "Blood pressure monitors"
+        ]
+      ],
+      [
+        "First aid & supplies",
+        [
+          "Gauze & plasters kit",
+          "Surgical spirit 500ml",
+          "Face masks (50 pack)",
+          "Gloves (100 pack)",
+          "Digital thermometer"
+        ]
+      ],
+      [
+        "Wellness & supplements",
+        [
+          "Vitamin C 1000mg",
+          "Zinc tablets",
+          "Immunity multivitamins",
+          "Cough syrup",
+          "Anti-allergy (Cetirizine)"
+        ]
+      ]
+    ],
+    "services_list": [
+      {
+        "name": "Prescription refill",
+        "desc": "Photo on WhatsApp → ready for pickup, or delivered.",
+        "price": "Same as in-store"
+      },
+      {
+        "name": "Wholesale supply",
+        "desc": "Clinics, pharmacies and NGOs: carton pricing on request.",
+        "price": "Trade pricing"
+      },
+      {
+        "name": "Stock check",
+        "desc": "Message before you travel across town — we'll hold it.",
+        "price": "Free"
+      }
+    ],
+    "branches": [
+      {
+        "name": "Sinkor Branch",
+        "addr": "22nd Street, Tubman Blvd, Sinkor",
+        "hours": "Open 24 hours",
+        "phone": "+231 88 614 3143",
+        "wa": "231886143143",
+        "main": true
+      }
+    ],
+    "gallery": [
+      [
+        "hero.webp",
+        "wide"
+      ],
+      [
+        "g1.webp",
+        ""
+      ],
+      [
+        "g2.webp",
+        ""
+      ]
+    ],
+    "visit_note": "On Tubman Boulevard at 22nd Street, Sinkor — brightly lit front, open through the night.",
+    "booking_note": "Send your list or a photo of your prescription. We'll confirm availability and total before you travel."
+  }
+}

@@ -1,0 +1,320 @@
+{
+  "slug": "kaldis-koffee",
+  "kind": "restaurant",
+  "data": {
+    "folder": "kaldis-koffee",
+    "slug": "kaldis-koffee",
+    "img": "kaldis",
+    "name": "Kaldi's Koffee",
+    "kicker": "Coffee · Bakery",
+    "tagline": "The coffee corner of 15th Street.",
+    "title": "Kaldi's Koffee — Coffee, Bakery & Breakfast on 15th Street, Sinkor, Monrovia",
+    "desc": "Fresh coffee, pastries and all-day breakfast at Kaldi's Koffee, 15th Street, Sinkor, Monrovia. Order on WhatsApp in one tap.",
+    "footer_about": "A Sinkor institution for great coffee, fresh bakes and easy meetings — right on 15th Street, Monrovia.",
+    "street": "15th Street",
+    "area": "Sinkor, Monrovia",
+    "area_short": "Sinkor",
+    "phone": "+231 77 609 8216",
+    "phone_tel": "+231776098216",
+    "wa": "231776098216",
+    "map_query": "Kaldi's Koffee, 15th Street, Sinkor, Monrovia, Liberia",
+    "rating": 4.6,
+    "reviews": 180,
+    "hours_short": "Open daily from 7:00",
+    "schema_type": "CafeOrCoffeeShop",
+    "font": "fraunces",
+    "head_w": 600,
+    "head_ls": "-0.02em",
+    "radius": "16px",
+    "radius_lg": "22px",
+    "theme": {
+      "paper": "#FBF7F0",
+      "tint": "#F2ECE1",
+      "card": "#FFFFFF",
+      "ink": "#241F1A",
+      "muted": "#6F675C",
+      "accent": "#A65A32",
+      "accent2": "#7A3E1F",
+      "on_accent": "#FFF9F1",
+      "line": "#E7DECE",
+      "line_strong": "#C9B89E"
+    },
+    "wa_msg": "Hello Kaldi's Koffee! I found your website and would like to place an order.",
+    "nav": [
+      [
+        "Menu",
+        "menu"
+      ],
+      [
+        "Our story",
+        "story"
+      ],
+      [
+        "Gallery",
+        "gallery"
+      ],
+      [
+        "Visit",
+        "visit"
+      ]
+    ],
+    "wa_cta": "Order on WhatsApp",
+    "hero_eyebrow": "Sinkor's coffee corner",
+    "hero_h1": "Good coffee.<br>Fresh bakes.<br><em>Sinkor mornings.</em>",
+    "hero_sub": "Single-origin espresso, pastries baked in-house and a all-day breakfast menu — served on 15th Street since the neighbourhood needed a proper cup.",
+    "stats": [
+      [
+        "7:00",
+        "Doors open, Mon–Sat"
+      ],
+      [
+        "100%",
+        "Pastries baked daily in-house"
+      ],
+      [
+        "One tap",
+        "WhatsApp pre-orders"
+      ]
+    ],
+    "panels": [
+      {
+        "id": "espresso",
+        "label": "Espresso bar",
+        "items": [
+          {
+            "name": "Espresso",
+            "desc": "Double shot, locally roasted house blend.",
+            "price": "$2.00"
+          },
+          {
+            "name": "Americano",
+            "desc": "Long black, hot or iced.",
+            "price": "$2.50"
+          },
+          {
+            "name": "Cappuccino",
+            "desc": "Silky microfoam, cinnamon dusted.",
+            "price": "$3.50"
+          },
+          {
+            "name": "Café Latte",
+            "desc": "Vanilla or caramel on request.",
+            "price": "$3.75"
+          },
+          {
+            "name": "Mocha",
+            "desc": "Espresso, dark chocolate, steamed milk.",
+            "price": "$4.00",
+            "tag": "Best seller"
+          },
+          {
+            "name": "Cold Brew",
+            "desc": "18-hour steeped, over ice.",
+            "price": "$4.00"
+          },
+          {
+            "name": "Fresh Ginger & Lemongrass Tea",
+            "desc": "Brewed fresh every morning.",
+            "price": "$2.50"
+          },
+          {
+            "name": "Hot Chocolate",
+            "desc": "Rich, not too sweet.",
+            "price": "$3.25"
+          }
+        ]
+      },
+      {
+        "id": "bakery",
+        "label": "Bakery",
+        "items": [
+          {
+            "name": "Butter Croissant",
+            "desc": "Folded in-house, baked at dawn.",
+            "price": "$2.75",
+            "tag": "Baked here"
+          },
+          {
+            "name": "Cinnamon Roll",
+            "desc": "Cream-cheese glaze.",
+            "price": "$3.25"
+          },
+          {
+            "name": "Banana Bread",
+            "desc": "Thick slice, warm on request.",
+            "price": "$2.50"
+          },
+          {
+            "name": "Chocolate Chip Cookies",
+            "desc": "Bag of three.",
+            "price": "$2.25"
+          },
+          {
+            "name": "Meat Pie",
+            "desc": "Liberian style, flaky pastry.",
+            "price": "$2.00",
+            "tag": "Local favourite"
+          },
+          {
+            "name": "Chicken Panini",
+            "desc": "Press-grilled, with salad.",
+            "price": "$6.50"
+          },
+          {
+            "name": "Cheese & Spinach Quiche",
+            "desc": "Slice, served warm.",
+            "price": "$4.50"
+          },
+          {
+            "name": "Cheesecake Slice",
+            "desc": "Fridge-cold, berry coulis.",
+            "price": "$4.00"
+          }
+        ]
+      },
+      {
+        "id": "breakfast",
+        "label": "Breakfast & plates",
+        "items": [
+          {
+            "name": "Kaldi's Big Breakfast",
+            "desc": "Eggs, sausage, house bread, fruit.",
+            "price": "$8.50",
+            "tag": "All day"
+          },
+          {
+            "name": "Shakshuka",
+            "desc": "Baked eggs, spiced tomato, bread.",
+            "price": "$7.50"
+          },
+          {
+            "name": "Avocado Toast",
+            "desc": "Sourdough, chilli, lime.",
+            "price": "$6.00",
+            "tag": "Vegetarian"
+          },
+          {
+            "name": "Yogurt & Granola Bowl",
+            "desc": "Seasonal fruit, honey.",
+            "price": "$4.75"
+          },
+          {
+            "name": "Omelette of the Day",
+            "desc": "Ask the counter — changes daily.",
+            "price": "$6.75"
+          },
+          {
+            "name": "Club Sandwich",
+            "desc": "Toasted, with fries.",
+            "price": "$8.00"
+          },
+          {
+            "name": "Chicken Caesar Salad",
+            "desc": "Cos, parmesan, croutons.",
+            "price": "$8.50"
+          },
+          {
+            "name": "Fresh Fruit Platter",
+            "desc": "Whatever is best at the market.",
+            "price": "$5.00"
+          }
+        ]
+      },
+      {
+        "id": "smoothies",
+        "label": "Smoothies & juices",
+        "items": [
+          {
+            "name": "Mango Sunshine",
+            "desc": "Mango, pineapple, ginger.",
+            "price": "$4.50"
+          },
+          {
+            "name": "Green Reset",
+            "desc": "Spinach, apple, pineapple, lime.",
+            "price": "$4.75"
+          },
+          {
+            "name": "Bissap Cooler",
+            "desc": "Chilled hibiscus, mint.",
+            "price": "$3.50",
+            "tag": "Local"
+          },
+          {
+            "name": "Ginger Beer (house)",
+            "desc": "Fiery, made here.",
+            "price": "$3.00"
+          },
+          {
+            "name": "Fresh Orange Juice",
+            "desc": "Squeezed to order.",
+            "price": "$3.50"
+          },
+          {
+            "name": "Banana & Peanut Smoothie",
+            "desc": "Liberian peanuts, honey.",
+            "price": "$4.25"
+          }
+        ]
+      }
+    ],
+    "features": [
+      [
+        "coffee",
+        "Proper coffee",
+        "House blend, dialled in every morning — espresso, filter, cold brew."
+      ],
+      [
+        "wifi",
+        "Work-friendly",
+        "Fast Wi-Fi, plug points and tables that don't rush you out."
+      ],
+      [
+        "bag",
+        "Grab & go",
+        "Message ahead and your order is bagged, waiting and paid-up front."
+      ],
+      [
+        "leaf",
+        "Baked fresh",
+        "Croissants, cinnamon rolls and meat pies out of the oven daily."
+      ]
+    ],
+    "services_list": [
+      {
+        "name": "Coffee & bakery catering",
+        "desc": "Meetings, NGO workshops and office Fridays — delivered across Sinkor.",
+        "price": "From $8 / head"
+      },
+      {
+        "name": "Pre-order & pick-up",
+        "desc": "WhatsApp your office run the night before; collect at the counter.",
+        "price": "No surcharge"
+      },
+      {
+        "name": "Event coffee cart",
+        "desc": "We bring the barista bar to your office or launch.",
+        "price": "Ask for a quote"
+      }
+    ],
+    "gallery": [
+      [
+        "g1.webp",
+        ""
+      ],
+      [
+        "g2.webp",
+        ""
+      ],
+      [
+        "g3.webp",
+        "tall"
+      ],
+      [
+        "g4.webp",
+        "wide"
+      ]
+    ],
+    "visit_note": "Two minutes from the 15th Street junction — look for the glass front and the coffee grinder in the window."
+  }
+}

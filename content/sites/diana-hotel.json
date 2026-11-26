@@ -1,0 +1,177 @@
+{
+  "slug": "diana-hotel",
+  "kind": "hotel",
+  "data": {
+    "folder": "diana-hotel",
+    "slug": "diana-hotel",
+    "img": "diana",
+    "name": "Diana Hotel",
+    "kicker": "Hotel · Shuttle",
+    "tagline": "Land, check in, unwind.",
+    "title": "Diana Hotel — Central Monrovia Hotel with Restaurant & Airport Shuttle",
+    "desc": "Diana Hotel, Central Monrovia — comfortable rooms, an in-house restaurant and a reliable Roberts International airport shuttle. Book direct on WhatsApp.",
+    "footer_about": "A dependable 3-star address in central Monrovia with an in-house restaurant, bar and airport shuttle that actually shows up.",
+    "street": "Broad Street",
+    "area": "Central Monrovia",
+    "area_short": "Central Monrovia",
+    "phone": "+231 77 756 3333",
+    "phone_tel": "+231777563333",
+    "wa": "231777563333",
+    "map_query": "Diana Hotel, Monrovia, Liberia",
+    "rating": 3.8,
+    "reviews": null,
+    "hours_short": "Reception 24 hours",
+    "schema_type": "Hotel",
+    "font": "jakarta",
+    "head_w": 700,
+    "head_ls": "-0.02em",
+    "radius": "16px",
+    "radius_lg": "24px",
+    "theme": {
+      "paper": "#F4F6F5",
+      "tint": "#E8EDEB",
+      "card": "#FFFFFF",
+      "ink": "#12211C",
+      "muted": "#5C6B66",
+      "accent": "#0E6E5C",
+      "accent2": "#C9A227",
+      "on_accent": "#FFFFFF",
+      "line": "#DCE4E0",
+      "line_strong": "#AFC4BC"
+    },
+    "wa_msg": "Hello Diana Hotel! I'd like to book a room / ask about the airport shuttle.",
+    "nav": [
+      [
+        "Rooms",
+        "rooms"
+      ],
+      [
+        "Restaurant",
+        "dining"
+      ],
+      [
+        "Gallery",
+        "gallery"
+      ],
+      [
+        "Booking",
+        "booking"
+      ]
+    ],
+    "wa_cta": "Book a room",
+    "hero_eyebrow": "Central Monrovia · 3-star",
+    "hero_h1": "A proper hotel,<br><em>minutes from everything.</em>",
+    "hero_sub": "Diana Hotel puts you in the middle of central Monrovia — with a restaurant downstairs, a bar that stays open, and a shuttle that meets the red-eye at Roberts International.",
+    "stats": [
+      [
+        "24/7",
+        "Reception & shuttle desk"
+      ],
+      [
+        "3★",
+        "Comfortable, dependable rooms"
+      ],
+      [
+        "RIA",
+        "Airport transfers, day or night"
+      ]
+    ],
+    "panels": [],
+    "features": [
+      [
+        "car",
+        "Airport shuttle",
+        "Scheduled RIA transfers, day or night — book with your room."
+      ],
+      [
+        "coffee",
+        "In-house restaurant",
+        "Liberian and continental plates, breakfast to late dinner."
+      ],
+      [
+        "wifi",
+        "Stay connected",
+        "Wi-Fi in rooms and public areas, plus backup power."
+      ],
+      [
+        "calendar",
+        "Conference room",
+        "Meetings and training sessions for up to 40, with catering."
+      ]
+    ],
+    "rooms": [
+      {
+        "name": "Standard Room",
+        "img": "g2.webp",
+        "price": "$65",
+        "unit": "per night",
+        "desc": "Comfortable queen room with air-conditioning, en-suite bathroom and Wi-Fi — the straightforward Monrovia stay.",
+        "amen": [
+          "Queen bed",
+          "A/C",
+          "En-suite",
+          "Wi-Fi"
+        ]
+      },
+      {
+        "name": "Deluxe Room",
+        "img": "g1.webp",
+        "price": "$85",
+        "unit": "per night",
+        "desc": "More space, a seating area and a better view. Popular with NGO staff on longer assignments.",
+        "amen": [
+          "King bed",
+          "A/C",
+          "Seating area",
+          "Wi-Fi",
+          "Mini fridge"
+        ]
+      },
+      {
+        "name": "Executive Suite",
+        "img": "g3.webp",
+        "price": "$110",
+        "unit": "per night",
+        "desc": "Separate living room, work desk and priority shuttle booking — for longer stays and visiting officials.",
+        "amen": [
+          "King bed",
+          "Living room",
+          "Work desk",
+          "A/C",
+          "Wi-Fi"
+        ]
+      }
+    ],
+    "amenities": [
+      "Airport shuttle",
+      "Restaurant & bar",
+      "Free Wi-Fi",
+      "Backup generator",
+      "Laundry",
+      "Conference room",
+      "Secure parking",
+      "24-hour reception"
+    ],
+    "restaurant_note": "The restaurant serves Liberian staples and continental plates from 7:00 to 22:00, and the bar stays open later for guests.",
+    "gallery": [
+      [
+        "hero.webp",
+        "wide"
+      ],
+      [
+        "g1.webp",
+        ""
+      ],
+      [
+        "g2.webp",
+        ""
+      ],
+      [
+        "g3.webp",
+        "tall"
+      ]
+    ],
+    "visit_note": "Central Monrovia — close to the commercial district, banks and government offices, with easy access to the airport road.",
+    "booking_note": "Send your dates and we'll confirm room and shuttle together on WhatsApp — usually within the hour."
+  }
+}

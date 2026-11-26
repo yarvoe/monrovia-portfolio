@@ -1,0 +1,234 @@
+{
+  "slug": "glow-salon-spa",
+  "kind": "beauty",
+  "data": {
+    "folder": "glow-salon-spa",
+    "slug": "glow-salon-spa",
+    "img": "glow",
+    "name": "Glow Salon & Spa",
+    "kicker": "Salon · Spa · 13th Street",
+    "tagline": "Book the appointment. Keep the glow.",
+    "title": "Glow Salon & Spa — Hair, Nails & Spa on 13th Street, Sinkor, Monrovia",
+    "desc": "Glow Salon & Spa, 13th Street, Sinkor — 5.0★ rated hair, nails, facials and massage. See the price list and book your appointment on WhatsApp.",
+    "footer_about": "A 5.0-star rated salon and spa on 13th Street, Sinkor — hair, nails, skin and massage under one calm roof.",
+    "street": "13th Street",
+    "area": "Sinkor, Monrovia",
+    "area_short": "Sinkor",
+    "phone": "+231 88 052 0360",
+    "phone_tel": "+231880520360",
+    "wa": "231880520360",
+    "map_query": "Glow Salon and Spa, 13th Street, Sinkor, Monrovia, Liberia",
+    "rating": 5.0,
+    "reviews": 40,
+    "hours_short": "Mon–Sat, 9:00–19:00",
+    "schema_type": "BeautySalon",
+    "font": "bodoni",
+    "head_w": 600,
+    "head_ls": "-0.01em",
+    "radius": "18px",
+    "radius_lg": "26px",
+    "theme": {
+      "paper": "#FBF6F3",
+      "tint": "#F4E8E1",
+      "card": "#FFFFFF",
+      "ink": "#2A1D1A",
+      "muted": "#7A675F",
+      "accent": "#B0724A",
+      "accent2": "#8E4F34",
+      "on_accent": "#FFFAF5",
+      "line": "#EDDCD1",
+      "line_strong": "#CDAE9B"
+    },
+    "wa_msg": "Hello Glow Salon & Spa! I'd like to book an appointment.",
+    "nav": [
+      [
+        "Services",
+        "services"
+      ],
+      [
+        "Gallery",
+        "gallery"
+      ],
+      [
+        "Book",
+        "book"
+      ],
+      [
+        "Visit",
+        "visit"
+      ]
+    ],
+    "wa_cta": "Book appointment",
+    "hero_eyebrow": "5.0 ★ · 13th Street, Sinkor",
+    "hero_h1": "Walk in tired.<br><em>Walk out glowing.</em>",
+    "hero_sub": "Hair, nails, skin and massage from a team Sinkor keeps coming back to. Every service has a price on this page — and every appointment is one WhatsApp message away.",
+    "stats": [
+      [
+        "5.0★",
+        "Perfect rating from Glow clients"
+      ],
+      [
+        "6 days",
+        "Open Monday to Saturday"
+      ],
+      [
+        "All hair",
+        "Natural, relaxed, braids & wigs"
+      ]
+    ],
+    "services": [
+      {
+        "group": "Hair",
+        "items": [
+          {
+            "name": "Wash, blow-dry & style",
+            "desc": "Including deep-condition treatment.",
+            "dur": "60–90 min",
+            "price": "$25"
+          },
+          {
+            "name": "Relaxer / retouch",
+            "desc": "Includes trim and finish.",
+            "dur": "90 min",
+            "price": "$40"
+          },
+          {
+            "name": "Braids & cornrows",
+            "desc": "Priced by style; ask for the board.",
+            "dur": "2–4 hrs",
+            "price": "From $35"
+          },
+          {
+            "name": "Wig install & styling",
+            "desc": "Frontal, closure or glueless.",
+            "dur": "90 min",
+            "price": "From $45"
+          },
+          {
+            "name": "Silk press",
+            "desc": "Straight, swingy and protected.",
+            "dur": "90 min",
+            "price": "$35"
+          }
+        ]
+      },
+      {
+        "group": "Nails",
+        "items": [
+          {
+            "name": "Classic manicure",
+            "desc": "Shape, cuticle care, polish.",
+            "dur": "45 min",
+            "price": "$15"
+          },
+          {
+            "name": "Classic pedicure",
+            "desc": "Soak, scrub, massage, polish.",
+            "dur": "60 min",
+            "price": "$20"
+          },
+          {
+            "name": "Gel manicure",
+            "desc": "Two-week shine.",
+            "dur": "60 min",
+            "price": "$25"
+          },
+          {
+            "name": "Acrylic full set",
+            "desc": "Any shape, any colour.",
+            "dur": "90 min",
+            "price": "$35"
+          }
+        ]
+      },
+      {
+        "group": "Skin & spa",
+        "items": [
+          {
+            "name": "Glow facial",
+            "desc": "Deep cleanse, exfoliation, mask, massage.",
+            "dur": "60 min",
+            "price": "$30"
+          },
+          {
+            "name": "Back & shoulder massage",
+            "desc": "For desk-bound shoulders.",
+            "dur": "45 min",
+            "price": "$25"
+          },
+          {
+            "name": "Full-body massage",
+            "desc": "Relaxation or deep tissue.",
+            "dur": "60 min",
+            "price": "$40"
+          },
+          {
+            "name": "Waxing",
+            "desc": "Face, underarm, leg — charged per area.",
+            "dur": "15–45 min",
+            "price": "From $8"
+          }
+        ]
+      },
+      {
+        "group": "Makeup",
+        "items": [
+          {
+            "name": "Event makeup",
+            "desc": "Weddings, birthdays, shoots.",
+            "dur": "60 min",
+            "price": "$35"
+          },
+          {
+            "name": "Bridal package",
+            "desc": "Trial, day-of makeup and touch-up kit.",
+            "dur": "By appointment",
+            "price": "From $120"
+          }
+        ]
+      }
+    ],
+    "features": [
+      [
+        "calendar",
+        "Real appointment times",
+        "Pick a slot on WhatsApp and it's held for you — no sitting in the queue."
+      ],
+      [
+        "sparkle",
+        "Price list, published",
+        "Exactly what each service costs before you sit down."
+      ],
+      [
+        "star",
+        "5.0-star service",
+        "A perfect rating, maintained one client at a time."
+      ],
+      [
+        "leaf",
+        "Clean products",
+        "Sanitised tools and skin-friendly products — every station, every client."
+      ]
+    ],
+    "gallery": [
+      [
+        "hero.webp",
+        "wide"
+      ],
+      [
+        "g1.webp",
+        ""
+      ],
+      [
+        "g2.webp",
+        ""
+      ],
+      [
+        "g3.webp",
+        ""
+      ]
+    ],
+    "visit_note": "Glow is at 13th Street, Sinkor — turn off Tubman Boulevard and look for the salon signage; there's parking on the street.",
+    "booking_note": "Choose your service and preferred time — we'll confirm on WhatsApp and hold the slot for you."
+  }
+}

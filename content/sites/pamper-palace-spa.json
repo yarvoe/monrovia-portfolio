@@ -1,0 +1,221 @@
+{
+  "slug": "pamper-palace-spa",
+  "kind": "spa",
+  "data": {
+    "folder": "pamper-palace-spa",
+    "slug": "pamper-palace-spa",
+    "img": "pamper",
+    "name": "Pamper Palace Spa",
+    "short": "Pamper Palace",
+    "kicker": "Day Spa · Congo Town",
+    "tagline": "An afternoon that resets the week.",
+    "title": "Pamper Palace Spa — Luxury Day Spa Packages at Colony Club, Congo Town, Monrovia",
+    "desc": "Pamper Palace Spa at Colony Club Resort, Congo Town — massage, facials, body treatments and couples' packages. Book your wellness day on WhatsApp.",
+    "footer_about": "A full-service day spa inside the Colony Club grounds in Congo Town — massage, skin, body and couples' rituals.",
+    "street": "Colony Club Resort",
+    "area": "Congo Town, Monrovia",
+    "area_short": "Congo Town",
+    "phone": "+231 88 651 7005",
+    "phone_tel": "+231886517005",
+    "wa": "231886517005",
+    "map_query": "Colony Club Resort, Congo Town, Monrovia, Liberia",
+    "rating": 4.7,
+    "reviews": 25,
+    "hours_short": "Tue–Sun, 10:00–20:00",
+    "schema_type": "DaySpa",
+    "font": "jost",
+    "head_w": 500,
+    "head_ls": "0.02em",
+    "radius": "18px",
+    "radius_lg": "28px",
+    "theme": {
+      "paper": "#F8F4EF",
+      "tint": "#EFE7DC",
+      "card": "#FFFFFF",
+      "ink": "#231D18",
+      "muted": "#75695E",
+      "accent": "#93712F",
+      "accent2": "#4A5D4E",
+      "on_accent": "#FFFAF0",
+      "line": "#E6DCCB",
+      "line_strong": "#C7B696"
+    },
+    "wa_msg": "Hello Pamper Palace Spa! I'd like to book a treatment / package.",
+    "nav": [
+      [
+        "Packages",
+        "packages"
+      ],
+      [
+        "Treatments",
+        "services"
+      ],
+      [
+        "Gallery",
+        "gallery"
+      ],
+      [
+        "Book",
+        "book"
+      ]
+    ],
+    "wa_cta": "Book a treatment",
+    "hero_eyebrow": "Colony Club · Congo Town",
+    "hero_h1": "Slow down.<br><em>Properly.</em>",
+    "hero_sub": "A day spa in the Colony Club grounds: warm rooms, skilled hands, no rush. Come alone for the reset, or bring someone and make it an occasion.",
+    "stats": [
+      [
+        "4.7★",
+        "Guest rating across treatments"
+      ],
+      [
+        "Couples",
+        "Side-by-side rooms available"
+      ],
+      [
+        "Half-day",
+        "Packages for real downtime"
+      ]
+    ],
+    "services": [
+      {
+        "group": "Massage",
+        "items": [
+          {
+            "name": "Swedish relaxation massage",
+            "desc": "Full body, warm oil, medium pressure.",
+            "dur": "60 min",
+            "price": "$45"
+          },
+          {
+            "name": "Deep tissue massage",
+            "desc": "For knots that have been there a while.",
+            "dur": "60 min",
+            "price": "$55"
+          },
+          {
+            "name": "Hot stone massage",
+            "desc": "Heated basalt stones, deep warmth.",
+            "dur": "75 min",
+            "price": "$65"
+          },
+          {
+            "name": "Couples' massage (2 guests)",
+            "desc": "Side-by-side rooms, same time slot.",
+            "dur": "60 min",
+            "price": "$90"
+          }
+        ]
+      },
+      {
+        "group": "Facials & body",
+        "items": [
+          {
+            "name": "Signature glow facial",
+            "desc": "Cleanse, exfoliate, mask, massage.",
+            "dur": "60 min",
+            "price": "$40"
+          },
+          {
+            "name": "Deep-cleansing facial",
+            "desc": "Extraction and calming finish.",
+            "dur": "75 min",
+            "price": "$50"
+          },
+          {
+            "name": "Full-body scrub & wrap",
+            "desc": "Coffee scrub, hydrating wrap.",
+            "dur": "90 min",
+            "price": "$70"
+          },
+          {
+            "name": "Mani & pedi duo",
+            "desc": "Hands and feet, done properly.",
+            "dur": "90 min",
+            "price": "$45"
+          }
+        ]
+      },
+      {
+        "group": "Extras",
+        "items": [
+          {
+            "name": "Scalp massage",
+            "desc": "Add-on to any treatment.",
+            "dur": "20 min",
+            "price": "$15"
+          },
+          {
+            "name": "Foot reflexology",
+            "desc": "A favourite after long weeks.",
+            "dur": "30 min",
+            "price": "$25"
+          },
+          {
+            "name": "Sauna & steam access",
+            "desc": "With any treatment booking.",
+            "dur": "45 min",
+            "price": "$10"
+          }
+        ]
+      }
+    ],
+    "packages": [
+      {
+        "name": "Half-Day Escape",
+        "price": "$95",
+        "desc": "60-min massage, glow facial and a light lunch by the pool.",
+        "tag": "Most booked"
+      },
+      {
+        "name": "Couples' Retreat",
+        "price": "$180",
+        "desc": "Two side-by-side massages, facial each and sauna access."
+      },
+      {
+        "name": "Bridal Glow",
+        "price": "$140",
+        "desc": "Full-body scrub, facial and mani-pedi ahead of the big day."
+      },
+      {
+        "name": "Monthly Reset",
+        "price": "$75",
+        "desc": "Monthly membership: one 60-min treatment and sauna access each month."
+      }
+    ],
+    "features": [
+      [
+        "leaf",
+        "Resort setting",
+        "Treatments inside the Colony Club grounds — greenery, pool and quiet."
+      ],
+      [
+        "calendar",
+        "Booked, not queued",
+        "Reserve a time and keep it. No double-booking."
+      ],
+      [
+        "star",
+        "4.7 stars",
+        "A reputation built on consistent, unhurried treatments."
+      ],
+      [
+        "sparkle",
+        "Couples & groups",
+        "Side-by-side rooms and packages for celebrations."
+      ]
+    ],
+    "gallery": [
+      [
+        "g1.webp",
+        "wide"
+      ],
+      [
+        "g2.webp",
+        ""
+      ]
+    ],
+    "visit_note": "Inside the Colony Club Resort grounds in Congo Town — tell security you're booked at Pamper Palace Spa.",
+    "booking_note": "Tell us the treatment or package and when you'd like to come — we'll confirm and reserve the room."
+  }
+}

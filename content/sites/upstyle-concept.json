@@ -1,0 +1,187 @@
+{
+  "slug": "upstyle-concept",
+  "kind": "beauty",
+  "data": {
+    "folder": "upstyle-concept",
+    "slug": "upstyle-concept",
+    "img": "upstyle",
+    "name": "UpStyle Concept Store",
+    "short": "UpStyle",
+    "kicker": "Fragrance · Accessories · Sinkor",
+    "tagline": "The details that finish the look.",
+    "title": "UpStyle Concept Store — Fragrance & Accessories Boutique, Tubman Blvd, Sinkor, Monrovia",
+    "desc": "UpStyle Concept Store on Tubman Boulevard, Sinkor — curated fragrances, watches, sunglasses and leather goods. Shop the lookbook and check out with Lonestar or Orange Money.",
+    "footer_about": "A curated boutique on Tubman Boulevard — fragrance, watches, shades and leather, chosen to finish the look rather than fill a shelf.",
+    "street": "Tubman Blvd",
+    "area": "Sinkor, Monrovia",
+    "area_short": "Sinkor",
+    "phone": "+231 88 700 0098",
+    "phone_tel": "+231887000098",
+    "wa": "231887000098",
+    "map_query": "UpStyle Concept Store, Tubman Boulevard, Sinkor, Monrovia, Liberia",
+    "rating": 4.7,
+    "reviews": 30,
+    "hours_short": "Mon–Sat, 10:00–20:00",
+    "schema_type": "ClothingStore",
+    "font": "sora",
+    "head_w": 600,
+    "head_ls": "-0.03em",
+    "radius": "4px",
+    "radius_lg": "6px",
+    "theme": {
+      "paper": "#F8F7F4",
+      "tint": "#EFEDE6",
+      "card": "#FFFFFF",
+      "ink": "#161512",
+      "muted": "#6B6862",
+      "accent": "#1A1A18",
+      "accent2": "#B08A47",
+      "on_accent": "#F7F5EF",
+      "line": "#E4E0D6",
+      "line_strong": "#BDB6A5"
+    },
+    "wa_msg": "Hello UpStyle! I'd like to order / ask about a product.",
+    "nav": [
+      [
+        "Shop the lookbook",
+        "shop"
+      ],
+      [
+        "Fragrance",
+        "fragrance"
+      ],
+      [
+        "Checkout",
+        "shop"
+      ],
+      [
+        "Visit",
+        "visit"
+      ]
+    ],
+    "wa_cta": "Shop on WhatsApp",
+    "hero_eyebrow": "Tubman Blvd · Sinkor",
+    "hero_h1": "The last 5%<br><em>of the outfit.</em>",
+    "hero_sub": "A concept store for the things you notice second — the watch, the shade, the scent that arrives before you do. Curated in Sinkor, delivered anywhere in Monrovia.",
+    "stats": [
+      [
+        "Lonestar",
+        "Mobile Money accepted"
+      ],
+      [
+        "Orange",
+        "Money accepted"
+      ],
+      [
+        "Same day",
+        "Delivery across Monrovia"
+      ]
+    ],
+    "products": [
+      {
+        "id": "noir-edp",
+        "name": "Noir Oud Eau de Parfum 50ml",
+        "cat": "Fragrance",
+        "price": 55.0,
+        "img": "g2.webp",
+        "tag": "New in",
+        "desc": "Smoked oud, amber and a dry woody base. Evening weight."
+      },
+      {
+        "id": "rose-edp",
+        "name": "Rose Atelier Eau de Parfum 50ml",
+        "cat": "Fragrance",
+        "price": 48.0,
+        "img": "g2.webp",
+        "desc": "Rose, peony and soft musk — a daytime signature."
+      },
+      {
+        "id": "citrus-edc",
+        "name": "Citrus Cologne 100ml",
+        "cat": "Fragrance",
+        "price": 38.0,
+        "img": "g2.webp",
+        "desc": "Bergamot and neroli; the hot-season default."
+      },
+      {
+        "id": "aviators",
+        "name": "Classic Aviator Sunglasses",
+        "cat": "Eyewear",
+        "price": 32.0,
+        "img": "g1.webp",
+        "tag": "Best seller",
+        "desc": "Metal frame, polarised lenses, unisex."
+      },
+      {
+        "id": "acetsq",
+        "name": "Acetate Square Sunglasses",
+        "cat": "Eyewear",
+        "price": 28.0,
+        "img": "g1.webp",
+        "desc": "Bold frame, sharp angles — very Sinkor."
+      },
+      {
+        "id": "gold-watch",
+        "name": "Minimal Gold Watch",
+        "cat": "Watches",
+        "price": 65.0,
+        "img": "g1.webp",
+        "desc": "Slim case, mesh band, Japanese movement."
+      },
+      {
+        "id": "leather-tote",
+        "name": "Structured Leather Tote",
+        "cat": "Bags",
+        "price": 72.0,
+        "img": "g1.webp",
+        "desc": "Full-grain finish, laptop-sized interior."
+      },
+      {
+        "id": "silk-scarf",
+        "name": "Printed Silk Scarf",
+        "cat": "Accessories",
+        "price": 22.0,
+        "img": "g1.webp",
+        "desc": "Hand-rolled edges; wear it three ways."
+      }
+    ],
+    "features": [
+      [
+        "bag",
+        "Lookbook online",
+        "The whole shelf, photographed — so you know what's actually in store this week."
+      ],
+      [
+        "truck",
+        "Same-day Monrovia",
+        "Bike or car delivery across Monrovia for orders placed before 4pm."
+      ],
+      [
+        "shield",
+        "Authentic only",
+        "Every bottle and watch verified — no grey-market stock."
+      ],
+      [
+        "star",
+        "Pay with MoMo",
+        "Lonestar and Orange Money accepted, with a WhatsApp receipt."
+      ]
+    ],
+    "gallery": [
+      [
+        "hero.webp",
+        "wide"
+      ],
+      [
+        "g1.webp",
+        ""
+      ],
+      [
+        "g2.webp",
+        ""
+      ]
+    ],
+    "visit_note": "On Tubman Boulevard in the Sinkor strip — parked-accessible and open late on Fridays.",
+    "booking_note": "Add items to your basket and check out on WhatsApp. Choose Lonestar or Orange Money when we confirm the order."
+  }
+}
